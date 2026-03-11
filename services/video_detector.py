@@ -1,13 +1,7 @@
 """
 services/video_detector.py
---------------------------
-Deepfake video detection using a pretrained Vision Transformer (ViT).
 
-APPROACH
-────────
-Instead of hand-crafted heuristics (which proved brittle across video types),
-we run a pretrained deepfake-detection model on sampled face crops and
-aggregate the per-frame scores into a final verdict.
+Deepfake video detection using a pretrained Vision Transformer (ViT).
 
 PRIMARY MODEL
 ─────────────
